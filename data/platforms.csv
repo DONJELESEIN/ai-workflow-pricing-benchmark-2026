@@ -1,0 +1,7 @@
+id,name,billingUnit,freeAllowance,entryMonthlyUsd,includedUnits,costPer10kStepsUsd,multiStepMultiplier
+zapier_pro,"Zapier Professional",task,100,29.99,750,103.5,linear_per_step
+make_core,"Make Core",credit,1000,10.59,10000,10.59,linear_per_module
+make_pro,"Make Pro",credit,1000,18.82,10000,18.82,linear_per_module
+n8n_cloud_starter,"n8n Cloud Starter",execution,0,24,2500,24,flat_per_workflow_run
+n8n_cloud_pro,"n8n Cloud Pro",execution,0,60,10000,60,flat_per_workflow_run
+n8n_self_hosted_vps,"Self-Hosted n8n (4GB VPS)",fixed_vps,0,12,250000,0.48,flat_server_capacity

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "2026.1",
+  "source": "https://flowpricinglab.com/",
+  "updatedAt": "2026-12-23",
+  "platforms": [
+    {
+      "id": "zapier_pro",
+      "name": "Zapier Professional",
+      "billingUnit": "task",
+      "freeAllowance": 100,
+      "entryMonthlyUsd": 29.99,
+      "includedUnits": 750,
+      "costPer10kStepsUsd": 103.5,
+      "multiStepMultiplier": "linear_per_step"
+    },
+    {
+      "id": "make_core",
+      "name": "Make Core",
+      "billingUnit": "credit",
+      "freeAllowance": 1000,
+      "entryMonthlyUsd": 10.59,
+      "includedUnits": 10000,
+      "costPer10kStepsUsd": 10.59,
+      "multiStepMultiplier": "linear_per_module"
+    },
+    {
+      "id": "make_pro",
+      "name": "Make Pro",
+      "billingUnit": "credit",
+      "freeAllowance": 1000,
+      "entryMonthlyUsd": 18.82,
+      "includedUnits": 10000,
+      "costPer10kStepsUsd": 18.82,
+      "multiStepMultiplier": "linear_per_module"
+    },
+    {
+      "id": "n8n_cloud_starter",
+      "name": "n8n Cloud Starter",
+      "billingUnit": "execution",
+      "freeAllowance": 0,
+      "entryMonthlyUsd": 24,
+      "includedUnits": 2500,
+      "costPer10kStepsUsd": 24,
+      "multiStepMultiplier": "flat_per_workflow_run"
+    },
+    {
+      "id": "n8n_cloud_pro",
+      "name": "n8n Cloud Pro",
+      "billingUnit": "execution",
+      "freeAllowance": 0,
+      "entryMonthlyUsd": 60,
+      "includedUnits": 10000,
+      "costPer10kStepsUsd": 60,
+      "multiStepMultiplier": "flat_per_workflow_run"
+    },
+    {
+      "id": "n8n_self_hosted_vps",
+      "name": "Self-Hosted n8n (4GB VPS)",
+      "billingUnit": "fixed_vps",
+      "freeAllowance": 0,
+      "entryMonthlyUsd": 12,
+      "includedUnits": 250000,
+      "costPer10kStepsUsd": 0.48,
+      "multiStepMultiplier": "flat_server_capacity"
+    }
+  ]
+}
